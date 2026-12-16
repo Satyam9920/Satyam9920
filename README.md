@@ -13,14 +13,9 @@
 
 ## 👨‍💻 About Me
 
-```java
-public class Satyam {
-    String education = "B.Tech CSE (IoT & Cyber Security incl. Blockchain), 2027";
-    String[] focus   = {"Java", "DBMS", "Operating Systems"};
-    String learning  = "Data Structures & Algorithms";
-    String goal      = "SDE / Java Developer Internship";
-}
-```
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2500&pause=1500&color=36BCF7&center=true&vCenter=true&multiline=true&width=600&height=200&lines=%F0%9F%8E%93+B.Tech+CSE+Student%2C+Batch+of+2027;%E2%98%95+Java%2C+DBMS+and+Operating+Systems;%F0%9F%A7%A0+Currently+learning+DSA;%F0%9F%9B%A0%EF%B8%8F+Building+with+Servlets%2C+JDBC+and+MySQL;%F0%9F%8E%AF+Seeking+SDE+%2F+Java+Developer+Internship" alt="B.Tech CSE Student, Batch of 2027. Java, DBMS and Operating Systems. Currently learning DSA. Building with Servlets, JDBC and MySQL. Seeking SDE / Java Developer Internship" />
+</div>
 
 ## 🛠️ Tech Stack
 
