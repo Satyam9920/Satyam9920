@@ -6,7 +6,7 @@
 
 <p>
 <a href="https://www.linkedin.com/in/satyam-saurav-1bb313338"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://mail.google.com/mail/?view=cm&fs=1&to=satyamsaurav9570@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=satyamsaurav9920@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 </div>
@@ -57,9 +57,9 @@ focused on building reliable backend applications. Open to <b>SDE and Java Devel
 ## Let's Connect
 
 <div align="center">
-<p>I'm open to internship opportunities and collaboration.<br/>Email: <b>satyamsaurav9570@gmail.com</b></p>
+<p>I'm open to internship opportunities and collaboration.<br/>Email: <b>satyamsaurav9920@gmail.com</b></p>
 <a href="https://www.linkedin.com/in/satyam-saurav-1bb313338"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHRleHQgeD0iMiIgeT0iMTkiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IndoaXRlIj5pbjwvdGV4dD48L3N2Zz4%3D" alt="Connect on LinkedIn" /></a>
-<a href="https://mail.google.com/mail/?view=cm&fs=1&to=satyamsaurav9570@gmail.com"><img src="https://img.shields.io/badge/Send_an_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email" /></a>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=satyamsaurav9920@gmail.com"><img src="https://img.shields.io/badge/Send_an_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email" /></a>
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=110&section=footer" alt="" />
