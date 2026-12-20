@@ -1,38 +1,49 @@
-&#x20;\<div align="center">
+<div align="center">
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=210&section=header&text=Satyam%20Saurav&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Java%20Developer%20%7C%20Backend%20Enthusiast&descAlignY=58](https://capsule-render.vercel.app/api?type=waving\&color=0:0f2027,50:203a43,100:2c5364\&height=210\&section=header\&text=Satyam%20Saurav\&fontSize=52\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=36\&desc=Java%20Developer%20%7C%20Backend%20Enthusiast\&descAlignY=58)" alt="Satyam Saurav" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Satyam%20Saurav&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Java%20Developer%20%7C%20Backend%20Enthusiast&descAlignY=58" alt="Satyam Saurav">
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=0A66C2&center=true&vCenter=true&width=600&lines=B.Tech+CSE+Student+at+LNCT+Bhopal;Building+with+Java%2C+JDBC+and+MySQL;Learning+Data+Structures+%26+Algorithms;Seeking+SDE+%2F+Java+Developer+Internships](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&duration=3000\&pause=800\&color=0A66C2\&center=true\&vCenter=true\&width=600\&lines=B.Tech+CSE+Student+at+LNCT+Bhopal;Building+with+Java%2C+JDBC+and+MySQL;Learning+Data+Structures+%26+Algorithms;Seeking+SDE+%2F+Java+Developer+Internships)" alt="Typing introduction" />
+**B.Tech CSE Student | LNCT Bhopal | Class of 2027**
 
-\<p> \<a href="[https://www.linkedin.com/in/satyam-saurav-1bb313338](https://www.linkedin.com/in/satyam-saurav-1bb313338)">\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />\</a> \<a href="[https://mail.google.com/mail/?view=cm&fs=1&to=satyamsaurav9920@gmail.com](https://mail.google.com/mail/?view=cm\&fs=1\&to=satyamsaurav9920@gmail.com)">\<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />\</a> \</p>
+<a href="https://www.linkedin.com/in/satyam-saurav-1bb313338"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+<a href="https://github.com/Satyam9920"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+<a href="mailto:satyamsaurav9920@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
 
-\</div>
+</div>
 
-## About Me
+---
 
-\<p align="center">
-Computer Science student with a strong foundation in \<b>Java, DBMS and Operating Systems\</b>,
-focused on building reliable backend applications. Open to \<b>SDE and Java Developer internships\</b>.
-\</p>
+## 👨‍💻 About Me
 
-\<div align="center">
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2500&pause=1500&color=0A66C2&center=true&vCenter=true&multiline=true&width=600&height=200&lines=%F0%9F%8E%93+B.Tech+CSE+Student%2C+Batch+of+2027;%E2%98%95+Java%2C+DBMS+and+Operating+Systems;%F0%9F%A7%A0+Currently+learning+DSA;%F0%9F%9B%A0%EF%B8%8F+Building+with+Servlets%2C+JDBC+and+MySQL;%F0%9F%8E%AF+Seeking+SDE+%2F+Java+Developer+Internship](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=19\&duration=2500\&pause=1500\&color=0A66C2\&center=true\&vCenter=true\&multiline=true\&width=600\&height=200\&lines=%F0%9F%8E%93+B.Tech+CSE+Student%2C+Batch+of+2027;%E2%98%95+Java%2C+DBMS+and+Operating+Systems;%F0%9F%A7%A0+Currently+learning+DSA;%F0%9F%9B%A0%EF%B8%8F+Building+with+Servlets%2C+JDBC+and+MySQL;%F0%9F%8E%AF+Seeking+SDE+%2F+Java+Developer+Internship)" alt="Student introduction" />
-\</div>
+Computer Science student with a strong foundation in **Java, DBMS and Operating Systems**, focused on building reliable backend applications.
 
-## Tech Stack
+- 🎓 B.Tech Computer Science & Engineering, LNCT Bhopal — 2027
+- ☕ Interested in Java and backend development.
+- 🧠 Currently strengthening Data Structures and Algorithms.
+- 🛠️ Building applications using Java, JDBC, MySQL and web technologies.
+- 🚀 Built **CodeAtlas**, a cross-language software architecture analysis platform.
+- 🎯 Open to SDE and Java Developer internship opportunities.
 
-\<div align="center">
-\<img src="[https://skillicons.dev/icons?i=java,spring,python,mysql,html,css,js,git,github](https://skillicons.dev/icons?i=java,spring,python,mysql,html,css,js,git,github)" alt="Java, Spring, Python, MySQL, HTML, CSS, JavaScript, Git and GitHub" />
-\<br/>\<br/>
-\<img src="[https://img.shields.io/badge/Servlets-007396?style=flat-square&logo=openjdk&logoColor=white](https://img.shields.io/badge/Servlets-007396?style=flat-square\&logo=openjdk\&logoColor=white)" alt="Servlets" />
-\<img src="[https://img.shields.io/badge/JDBC-4479A1?style=flat-square](https://img.shields.io/badge/JDBC-4479A1?style=flat-square)" alt="JDBC" />
-\<img src="[https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white](https://img.shields.io/badge/ESP32-E7352C?style=flat-square\&logo=espressif\&logoColor=white)" alt="ESP32" />
-\<img src="[https://img.shields.io/badge/Blynk_IoT-23C48E?style=flat-square](https://img.shields.io/badge/Blynk_IoT-23C48E?style=flat-square)" alt="Blynk IoT" />
-\</div>
+## 🛠️ Technical Skills
 
-## Featured Projects
+<div align="center">
 
-### 1. CodeAtlas — Cross-Language Software Architecture Intelligence Platform
+![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![JDBC](https://img.shields.io/badge/JDBC-4479A1?style=for-the-badge)
+![Servlets](https://img.shields.io/badge/Servlets-007396?style=for-the-badge)
+
+</div>
+
+## 🚀 Featured Projects
+
+### 1. CodeAtlas — Software Architecture Intelligence Platform
 
 A full-stack platform for analyzing Java and Python repositories and visualizing their software architecture.
 
@@ -44,7 +55,13 @@ A full-stack platform for analyzing Java and Python repositories and visualizing
 
 **Technologies:** Java, Spring Boot, Python, JavaScript, SQLite.
 
-🔗 [View CodeAtlas on GitHub](https://github.com/Satyam9920/CodeAtlas)
+<div align="center">
+
+<a href="https://github.com/Satyam9920/CodeAtlas">
+<img src="https://img.shields.io/badge/Explore_CodeAtlas-View_on_GitHub-181717?style=for-the-badge&logo=github" alt="Explore CodeAtlas">
+</a>
+
+</div>
 
 ### 2. Library Management System
 
@@ -58,21 +75,27 @@ ESP32 system with MQ gas and flame sensors, mobile alerts, a local buzzer and re
 
 **Technologies:** ESP32, Blynk, Sensors.
 
-## Activities & Certifications
+## 🏆 Activities & Certifications
 
 - **Smart India Hackathon 2025:** Participant; contributed to system design and a working prototype.
 - **Programming using Java:** Infosys Springboard.
 
-## GitHub Stats
 
-\<div align="center"> \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=Satyam9920&show_icons=true&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api?username=Satyam9920\&show_icons=true\&theme=transparent\&hide_border=true)" alt="GitHub stats" /> \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Satyam9920&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Satyam9920\&layout=compact\&theme=transparent\&hide_border=true)" alt="Top languages" /> \<br/> \<img src="[https://streak-stats.demolab.com?user=Satyam9920&theme=transparent&hide_border=true](https://streak-stats.demolab.com?user=Satyam9920\&theme=transparent\&hide_border=true)" alt="GitHub streak" /> \</div>
+## 📫 Let's Connect
 
-## Let's Connect
+<div align="center">
 
-\<div align="center">
-\<p>I'm open to internship opportunities and collaboration.\<br/>Email: \<b>satyamsaurav9920\@gmail.com\</b>\</p>
-\<a href="[https://www.linkedin.com/in/satyam-saurav-1bb313338](https://www.linkedin.com/in/satyam-saurav-1bb313338)">\<img src="[https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="Connect on LinkedIn" />\</a>
-\<a href="[https://mail.google.com/mail/?view=cm&fs=1&to=satyamsaurav9920@gmail.com](https://mail.google.com/mail/?view=cm\&fs=1\&to=satyamsaurav9920@gmail.com)">\<img src="[https://img.shields.io/badge/Send_an_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Send_an_Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Send an email" />\</a>
-\</div>
+I'm open to internship opportunities, learning opportunities and collaboration.
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:2c5364,100:0f2027\&height=110\&section=footer)" alt="" />
+**Email:** satyamsaurav9920@gmail.com
+
+<a href="https://www.linkedin.com/in/satyam-saurav-1bb313338"><img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+<a href="https://github.com/Satyam9920"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+
+</div>
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" alt="Footer">
+
+</div>
